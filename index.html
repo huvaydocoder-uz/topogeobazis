@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOPO GEOBAZIS</title>
+    <link rel="icon" href="./img.fy/logotip.png " />
+    <link rel="stylesheet" href="./index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <div class="container">
+      <header>
+        <a href="#">
+          <div class="left">
+            <img class="photo_logo" src="./img.fy/logotip.png" alt="Логотип" />
+          </div>
+        </a>
+        <div class="right">
+          <ul>
+            <li><a data-lang-key="home" href="#home">Главная</a></li>
+            <li><a data-lang-key="about" href="#about">О компании</a></li>
+            <li><a data-lang-key="services" href="#services">Виды услуг</a></li>
+            <li>
+              <a data-lang-key="advantages" href="#advantages">Преимущества</a>
+            </li>
+            <li><a data-lang-key="contacts" href="#contacts">Контакты</a></li>
+          </ul>
+          <button class="btn2"><i class="fa-solid fa-bars menu"></i></button>
+        </div>
+        <div class="contact-lang">
+          <a href="tel:+998997060604" class="btn"
+            ><i
+              style="font-size: 15px; margin-right: 8px"
+              class="fa-solid fa-phone"
+            ></i
+            >+998997060604</a
+          >
+          <div class="form-group col-md-3">
+            <select id="language-select" class="form-control btn-makro">
+              <option value="uz">
+                <img src="./img.fy/flag-uzb.png" alt="flag-uzb" />UZB
+              </option>
+              <option value="ru">
+                <img src="./img.fy/flag-russia.png" alt="flag-russia" />RUS
+              </option>
+              <option value="en">
+                <img src="./img.fy/flag-usa.png" alt="flag-usa" />ENG
+              </option>
+            </select>
+          </div>
+        </div>
+      </header>
+
+      <!-- Геодезические изыскания -->
+
+      <menu id="home">
+        <div class="left1">
+          <p data-lang-key="title" class="theme">
+            Геодезические изыскания и инженерные измерения <br />
+            <span>по всей территории Узбекистан</span>
+          </p>
+          <p data-lang-key="description" class="text1">
+            Мы выполняем полный спектр геодезических услуг — от топографической
+            съёмки до инженерно-строительного контроля. Точность, надёжность и
+            современное оборудование — основа нашей работы.
+          </p>
+          <button class="zk-btn">
+            <a
+              style="color: white; text-decoration: none"
+              href="https://t.me/jalolfuzaylov"
+              target="_blank"
+              >Заказать консультацию</a
+            >
+          </button>
+        </div>
+        <div class="right1">
+          <img class="rasm" src="./img.fy/geodezist.png" alt="Геодезист" />
+        </div>
+      </menu>
+
+      <!-- О компании -->
+      <nav id="about">
+        <div class="left2">
+          <div class="two_1">
+            <div class="okompani">
+              <p data-lang-key="company" class="okompani_text">компании</p>
+            </div>
+            <div class="logo">
+              <h1 style="color: white">OOO "TOPO GEOBAZIS"</h1>
+            </div>
+          </div>
+          <div class="text_matn">
+            <p data-lang-key="description2" class="desc">
+              Компания OOO «TOPO GEOBAZIS специализируется на
+              инженерно-геодезических работах. Мы проводим съёмку местности,
+              контроль строительства и геодезическое сопровождение проектов
+              любой сложности.
+            </p>
+            <br /><br />
+            <p data-lang-key="description3" class="desc">
+              Используем современное оборудование: тахеометры и GPS-приёмники.
+            </p>
+            <br /><br />
+            <p data-lang-key="description4" class="desc">
+              Гарантируем высокую точность, ответственность и соблюдение всех
+              стандартов.
+            </p>
+          </div>
+        </div>
+        <div class="right2">
+          <img
+            class="img_gril"
+            src="img.fy/detka.jpg"
+            alt="Команда геодезистов"
+          />
+          <div data-lang-key="profession" class="btn-knopku">
+            Точность — наша профессия
+          </div>
+        </div>
+      </nav>
+
+      <!-- Виды услуг -->
+      <section id="services">
+        <div class="section3">
+          <p data-lang-key="services" class="vid_btn">Виды услуг</p>
+          <div class="btnlar">
+            <button class="vid1 vid">
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <button class="vid2 vid">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <div class="carousel photos">
+          <div class="box">
+            <img class="res" src="./img.fy/toposemka1.jpeg" alt="" />
+            <p data-lang-key="work1" class="box_text">Топографическая съёмка</p>
+          </div>
+          <div class="box">
+            <img class="res" src="./img.fy/vinos_granits_uchastka.jpg" alt="" />
+            <p data-lang-key="work2" class="box_text">Вынос границ участка</p>
+          </div>
+          <div class="box">
+            <img
+              class="res"
+              src="./img.fy/kontrol-geodezicheskih-rabot.jpg"
+              alt=""
+            />
+            <p data-lang-key="work3" class="box_text">
+              Геодезический контроль строительства
+            </p>
+          </div>
+          <div class="box">
+            <img class="res" src="./img.fy/ispolnitelnaya-semka.jpg" alt="" />
+            <p data-lang-key="work4" class="box_text">Исполнительная съёмка</p>
+          </div>
+          <div class="box">
+            <img
+              class="res"
+              src="./img.fy/geodezicheskoe-privyazka-obyektov.jpg"
+              alt=""
+            />
+            <p data-lang-key="work5" class="box_text">
+              Геодезическая привязка объектов
+            </p>
+          </div>
+          <div class="box">
+            <img class="res" src="./img.fy/nivelir.jpg" alt="" />
+            <p data-lang-key="work6" class="box_text">
+              Нивелирование территорий
+            </p>
+          </div>
+          <div class="box">
+            <img class="res" src="./img.fy/raschyot-obyom.jpg" alt="" />
+            <p data-lang-key="work7" class="box_text">Расчёт объёма</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Наши преимущества -->
+      <article id="advantages">
+        <div data-lang-key="title2" class="nashi_4">Наши преимущества</div>
+        <div class="btnlar6">
+          <div class="btn_left">
+            <button class="knopku2">
+              <img src="./img.fy/ikonka1.svg" alt="" />
+              <p data-lang-key="advantages_type1" class="knk-text">Точность</p>
+            </button>
+            <button class="knopku2">
+              <img src="./img.fy/ikonka2.svg" alt="" />
+              <p data-lang-key="advantages_type2" class="knk-text">Скорость</p>
+            </button>
+            <button class="knopku2">
+              <img src="img.fy/ikonka3.svg" alt="" />
+              <p data-lang-key="advantages_type3" class="knk-text">Опыт</p>
+            </button>
+          </div>
+          <div class="btn-right">
+            <button class="knopku2">
+              <img src="./img.fy/ikonka4.svg" alt="" />
+              <p data-lang-key="advantages_type4" class="knk-text">
+                Современное оборудование
+              </p>
+            </button>
+            <button class="knopku2">
+              <img src="./img.fy/ikonka5.svg" alt="" />
+              <p data-lang-key="advantages_type5" class="knk-text">
+                Ответственность
+              </p>
+            </button>
+            <button class="knopku2">
+              <img src="./img.fy/ikonka6.svg" alt="" />
+              <p data-lang-key="advantages_type6" class="knk-text">
+                Контроль качества
+              </p>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- КОНТАКТЫ -->
+      <aside id="contacts">
+        <div class="left_box">
+          <div class="two_2">
+            <p data-lang-key="contact" class="two_text">Контакты</p>
+          </div>
+          <div class="logotip"><h1>OOO "TOPO GEOBAZIS"</h1></div>
+          <div class="text_box">
+            <h4 data-lang-key="phone" class="texth4">Телефон</h4>
+            <a href="tel:+998997060604" class="textp"
+              ><i
+                style="font-size: 18px; margin-right: 5px"
+                class="fa-solid phone fa-phone"
+              ></i
+              >+998997060604</a
+            >
+            <a href="tel:+998996625540" class="textp"
+              ><i
+                style="font-size: 18px; margin-right: 5px"
+                class="fa-solid phone fa-phone"
+              ></i
+              >+998996625540</a
+            >
+            <h4 data-lang-key="email" class="texth4">Почта</h4>
+            <p class="textp">topogebazis@mail.ru</p>
+            <h4 data-lang-key="address" class="texth4">Адрес</h4>
+            <p data-lang-key="address_name" class="textp">
+              Бухарский области, город Бухара, <br />
+              улица Хафиза Таниша Бухария 12/50"
+            </p>
+          </div>
+        </div>
+        <a href="https://maps.app.goo.gl/ZE9SoA2jsLpmUbKN8" target="_blank">
+          <div class="right_box">
+            <a
+              href="https://maps.app.goo.gl/ZE9SoA2jsLpmUbKN8"
+              target="_blank"
+              class="yandex_btn"
+            >
+              <i class="fa-solid fa-location-dot"></i>
+              <p data-lang-key="location" class="yandex_txt">
+                Наш локация в Google Карты
+              </p>
+            </a>
+          </div>
+        </a>
+      </aside>
+      <footer>
+        <img class="logo_foto" src="./img.fy/logotip.png" alt="logotip" />
+        <div>
+          <p data-lang-key="law" class="ftext">
+            © 2025 OOO "TOPO GEOBAZIS" Все права защищены.
+          </p>
+          <div class="social-links">
+            <h4 data-lang-key="social" class="ftext">Мы в социальное сетях</h4>
+            <a
+              href="https://telegram.me/geodeziya_xizmati_buxoro"
+              target="_blank"
+              ><i class="fab fa-telegram"></i
+            ></a>
+            <a href="https://instagram.com/topogeobazis" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div>
+          <a href="tel:+998997060604" class="fbutton"
+            ><i style="margin-right: 5px" class="fa-solid fa-phone"></i
+            >+998997060604</a
+          >
+          <a href="tel:+998996625540" class="fbutton"
+            ><i style="margin-right: 5px" class="fa-solid fa-phone"></i
+            >+998996625540</a
+          >
+        </div>
+      </footer>
+    </div>
+    <script>
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector("header");
+        if (window.scrollY > 50) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+    </script>
+    <script src="./index.js"></script>
+  </body>
+</html>
